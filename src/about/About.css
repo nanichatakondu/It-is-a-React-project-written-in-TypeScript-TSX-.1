@@ -1,0 +1,41 @@
+.about {
+  width: 100%;
+  background: black;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Image takes 80% of screen */
+.about-image {
+  width: 100%;
+  height: 70vh;        /* was 100vh */
+  object-fit: cover;
+  display: block;
+}
+
+
+/* Content smaller height */
+.about-content {
+  min-height: 60vh;   /* was 100vh */
+  padding: 20px 20px; /* reduced padding */
+  text-align: center;
+  background: #111;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Heading size */
+.about-content h1 {
+  font-size: 180px;    /* slightly smaller */
+  color: orange;
+  margin-bottom: 10px;
+}
+
+/* Paragraph size */
+.about-content p {
+  font-size: 90px;    /* reduced from 22px */
+  line-height: 1.5;
+}
